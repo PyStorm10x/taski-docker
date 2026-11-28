@@ -8,7 +8,9 @@ SECRET_KEY = 'django-insecure-j_89af+30&&4qm*8z9_(^zz8p4-ho8z_m6ylm0s$h!-p@on1_^
 
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost', '62.84.116.155']
+ALLOWED_HOSTS = ['taskidev.duckdns.org', 'localhost', '89.169.147.134']
+
+CSRF_TRUSTED_ORIGINS = ['https://taskidev.duckdns.org']
 
 # Application definition
 
